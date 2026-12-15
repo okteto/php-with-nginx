@@ -18,7 +18,7 @@ $ cd app
 $ okteto up
 ```
 
-> If this is the first you use Okteto, you'll need to [install the okteto CLI](https://okteto.com/docs/getting-started/installation/). 
+> If this is the first you use Okteto, you'll need to [install the okteto CLI](https://www.okteto.com/docs/get-started/install-okteto-cli/). 
 
 1. As long as `okteto up` is running, your local file system is connected to your remote development environment. Any change on the application code will be automatically synchronized and applied in your remote development environment. 
 
